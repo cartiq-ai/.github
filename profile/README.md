@@ -21,19 +21,19 @@ with your key as a bearer token.
 
 | Repository | What it is |
 |---|---|
-| [**mcp**](https://github.com/cartiq-ai/mcp) | MCP server: CartIQ's market tools in Claude, Cursor and any MCP client |
-| [**cli**](https://github.com/cartiq-ai/cli) | `cartiq` on the command line: search, offers, price history, market gaps |
-| [**sdk-ts**](https://github.com/cartiq-ai/sdk-ts) | TypeScript SDK (`@cartiq/sdk`), zero dependencies, runs anywhere `fetch` does |
-| [**sdk-python**](https://github.com/cartiq-ai/sdk-python) | Python SDK (`cartiq`), sync and async |
-| [**ui**](https://github.com/cartiq-ai/ui) | Reference commerce search UI in Astro, with a mock mode that runs without a key |
-| [**skills**](https://github.com/cartiq-ai/skills) | Agent Skills for product research and market-gap analysis, plus an example agent |
-| [**crawler**](https://github.com/cartiq-ai/crawler) | Sitemap-driven e-commerce crawler that extracts product data with small local LLMs |
-| [**citation-tracker**](https://github.com/cartiq-ai/citation-tracker) | Track which domains AI answer engines cite for your commerce queries |
+| [**cartiq-mcp**](https://github.com/cartiq-ai/cartiq-mcp) | MCP server: CartIQ's market tools in Claude, Cursor and any MCP client |
+| [**cartiq-cli**](https://github.com/cartiq-ai/cartiq-cli) | `cartiq` on the command line: search, offers, price history, market gaps |
+| [**cartiq-sdk-ts**](https://github.com/cartiq-ai/cartiq-sdk-ts) | TypeScript SDK (`@cartiq/sdk`), zero dependencies, runs anywhere `fetch` does |
+| [**cartiq-sdk-python**](https://github.com/cartiq-ai/cartiq-sdk-python) | Python SDK (`cartiq`), sync and async |
+| [**cartiq-ui**](https://github.com/cartiq-ai/cartiq-ui) | Reference commerce search UI in Astro, with a mock mode that runs without a key |
+| [**cartiq-skills**](https://github.com/cartiq-ai/cartiq-skills) | Agent Skills for product research and market-gap analysis, plus an example agent |
+| [**cartiq-crawler**](https://github.com/cartiq-ai/cartiq-crawler) | Sitemap-driven e-commerce crawler that extracts product data with small local LLMs |
+| [**cartiq-citation-tracker**](https://github.com/cartiq-ai/cartiq-citation-tracker) | Track which domains AI answer engines cite for your commerce queries |
 
-Archived for reference: [platform-v1](https://github.com/cartiq-ai/platform-v1),
-[voice-cart](https://github.com/cartiq-ai/voice-cart),
-[ondc-buyer-flows](https://github.com/cartiq-ai/ondc-buyer-flows),
-[hugo-site](https://github.com/cartiq-ai/hugo-site).
+Archived for reference: [cartiq-platform-v1](https://github.com/cartiq-ai/cartiq-platform-v1),
+[cartiq-voice-cart](https://github.com/cartiq-ai/cartiq-voice-cart),
+[cartiq-ondc-buyer-flows](https://github.com/cartiq-ai/cartiq-ondc-buyer-flows),
+[cartiq-hugo-site](https://github.com/cartiq-ai/cartiq-hugo-site).
 
 ## API
 
