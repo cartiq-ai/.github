@@ -1,0 +1,10 @@
+{
+  "org": "cartiq-ai",
+  "owners": ["dipankar"],
+  "exclude": ["claude"],
+  "exclude_repos": [],
+  "since": {},
+  "board_url": "https://github.com/orgs/cartiq-ai/projects/1",
+  "discussions_url": "https://github.com/orgs/cartiq-ai/discussions",
+  "max": 100
+}

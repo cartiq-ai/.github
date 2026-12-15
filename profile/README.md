@@ -30,16 +30,26 @@ with your key as a bearer token.
 | [**cartiq-crawler**](https://github.com/cartiq-ai/cartiq-crawler) | Sitemap-driven e-commerce crawler that extracts product data with small local LLMs |
 | [**cartiq-citation-tracker**](https://github.com/cartiq-ai/cartiq-citation-tracker) | Track which domains AI answer engines cite for your commerce queries |
 
-Archived for reference: [cartiq-platform-v1](https://github.com/cartiq-ai/cartiq-platform-v1),
-[cartiq-voice-cart](https://github.com/cartiq-ai/cartiq-voice-cart),
-[cartiq-ondc-buyer-flows](https://github.com/cartiq-ai/cartiq-ondc-buyer-flows),
-[cartiq-hugo-site](https://github.com/cartiq-ai/cartiq-hugo-site).
-
 ## API
 
 Interactive reference: [`openapi.json`](https://serve.cartiq.net/openapi.json). API keys:
 [cartiq.net](https://www.cartiq.net). Questions: hello@cartiq.net. Security reports:
 security@cartiq.net (see [SECURITY.md](https://github.com/cartiq-ai/.github/blob/main/SECURITY.md)).
 
-All repositories are MIT licensed. Contributions welcome; start with
-[CONTRIBUTING.md](https://github.com/cartiq-ai/.github/blob/main/CONTRIBUTING.md).
+All repositories are MIT licensed.
+
+## Contribute
+
+Everything here is open source, and contributions are welcome. Most of it runs offline, with mocks and tests that need no API key.
+
+- **Pick an issue** from the [public roadmap board](https://github.com/orgs/cartiq-ai/projects/1): look for `good first issue`, `help wanted` and `agent-ready`.
+- Ask questions and share ideas in [Discussions](https://github.com/orgs/cartiq-ai/discussions).
+- Read the [contributing guide](https://github.com/cartiq-ai/.github/blob/main/CONTRIBUTING.md) for how to claim an issue and open a pull request.
+
+## Contributors
+
+<!-- contributors:start -->
+
+Thank you to everyone who has contributed code, issues and ideas. Want to see your face here? Start with a [good first issue](https://github.com/orgs/cartiq-ai/projects/1) or say hello in [Discussions](https://github.com/orgs/cartiq-ai/discussions).
+
+<!-- contributors:end -->
