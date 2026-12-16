@@ -50,6 +50,14 @@ Everything here is open source, and contributions are welcome. Most of it runs o
 
 <!-- contributors:start -->
 
+<p align="left">
+<a href="https://github.com/vdimarco"><img src="https://github.com/vdimarco.png?size=96" width="48" height="48" alt="vdimarco" title="vdimarco"></a>
+<a href="https://github.com/Atarayo0"><img src="https://github.com/Atarayo0.png?size=96" width="48" height="48" alt="Atarayo0" title="Atarayo0"></a>
+<a href="https://github.com/NehaShekhawat30"><img src="https://github.com/NehaShekhawat30.png?size=96" width="48" height="48" alt="NehaShekhawat30" title="NehaShekhawat30"></a>
+<a href="https://github.com/MinaEwedaa"><img src="https://github.com/MinaEwedaa.png?size=96" width="48" height="48" alt="MinaEwedaa" title="MinaEwedaa"></a>
+<a href="https://github.com/yehia-official"><img src="https://github.com/yehia-official.png?size=96" width="48" height="48" alt="yehia-official" title="yehia-official"></a>
+</p>
+
 Thank you to everyone who has contributed code, issues and ideas. Want to see your face here? Start with a [good first issue](https://github.com/orgs/cartiq-ai/projects/1) or say hello in [Discussions](https://github.com/orgs/cartiq-ai/discussions).
 
 <!-- contributors:end -->
