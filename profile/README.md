@@ -59,6 +59,7 @@ Everything here is open source, and contributions are welcome. Most of it runs o
 <a href="https://github.com/gravion-ux"><img src="https://github.com/gravion-ux.png?size=96" width="48" height="48" alt="gravion-ux" title="gravion-ux"></a>
 <a href="https://github.com/Dimpi79"><img src="https://github.com/Dimpi79.png?size=96" width="48" height="48" alt="Dimpi79" title="Dimpi79"></a>
 <a href="https://github.com/ayushdwivedi-stack"><img src="https://github.com/ayushdwivedi-stack.png?size=96" width="48" height="48" alt="ayushdwivedi-stack" title="ayushdwivedi-stack"></a>
+<a href="https://github.com/techkayacodes"><img src="https://github.com/techkayacodes.png?size=96" width="48" height="48" alt="techkayacodes" title="techkayacodes"></a>
 </p>
 
 Thank you to everyone who has contributed code, issues and ideas. Want to see your face here? Start with a [good first issue](https://github.com/orgs/cartiq-ai/projects/1) or say hello in [Discussions](https://github.com/orgs/cartiq-ai/discussions).
