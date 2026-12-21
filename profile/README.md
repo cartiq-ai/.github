@@ -61,6 +61,7 @@ Everything here is open source, and contributions are welcome. Most of it runs o
 <a href="https://github.com/ayushdwivedi-stack"><img src="https://github.com/ayushdwivedi-stack.png?size=96" width="48" height="48" alt="ayushdwivedi-stack" title="ayushdwivedi-stack"></a>
 <a href="https://github.com/techkayacodes"><img src="https://github.com/techkayacodes.png?size=96" width="48" height="48" alt="techkayacodes" title="techkayacodes"></a>
 <a href="https://github.com/Song-d-s"><img src="https://github.com/Song-d-s.png?size=96" width="48" height="48" alt="Song-d-s" title="Song-d-s"></a>
+<a href="https://github.com/Mahdere2"><img src="https://github.com/Mahdere2.png?size=96" width="48" height="48" alt="Mahdere2" title="Mahdere2"></a>
 </p>
 
 Thank you to everyone who has contributed code, issues and ideas. Want to see your face here? Start with a [good first issue](https://github.com/orgs/cartiq-ai/projects/1) or say hello in [Discussions](https://github.com/orgs/cartiq-ai/discussions).
