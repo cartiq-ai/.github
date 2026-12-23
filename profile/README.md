@@ -46,6 +46,26 @@ Everything here is open source, and contributions are welcome. Most of it runs o
 - Ask questions and share ideas in [Discussions](https://github.com/orgs/cartiq-ai/discussions).
 - Read the [contributing guide](https://github.com/cartiq-ai/.github/blob/main/CONTRIBUTING.md) for how to claim an issue and open a pull request.
 
+### Pick a track
+
+Choose the kind of work you like, then take a `good first issue` in that track:
+
+- **Rust: CLI and MCP server**: [cartiq-cli and cartiq-mcp](https://github.com/search?q=repo%3Acartiq-ai%2Fcartiq-cli+repo%3Acartiq-ai%2Fcartiq-mcp+is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22&type=issues)
+- **SDKs: TypeScript and Python**: [cartiq-sdk-ts and cartiq-sdk-python](https://github.com/search?q=repo%3Acartiq-ai%2Fcartiq-sdk-ts+repo%3Acartiq-ai%2Fcartiq-sdk-python+is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22&type=issues)
+- **Web UI and data tools**: [cartiq-ui, cartiq-crawler and cartiq-citation-tracker](https://github.com/search?q=repo%3Acartiq-ai%2Fcartiq-ui+repo%3Acartiq-ai%2Fcartiq-crawler+repo%3Acartiq-ai%2Fcartiq-citation-tracker+is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22&type=issues)
+- **Agent Skills**: [cartiq-skills](https://github.com/search?q=repo%3Acartiq-ai%2Fcartiq-skills+is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22&type=issues)
+- **No code: curated lists**: add a project you know to one of our awesome lists: [list issues](https://github.com/search?q=repo%3Acartiq-ai%2Fawesome-ecommerce-search+repo%3Acartiq-ai%2Fawesome-price-tracking+repo%3Acartiq-ai%2Fawesome-product-data+is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22&type=issues)
+
+### Finished one? Try a second project
+
+The tools sit on the same API, so your first project gives you a head start on the next:
+
+- **cartiq-mcp → cartiq-skills**: the skills and the example agent run on top of the CartIQ MCP server, local `cartiq-mcp` or hosted.
+- **cartiq-sdk-ts ↔ cartiq-sdk-python**: the same API in two languages; a fix in one often needs the same change in the other.
+- **cartiq-cli ↔ cartiq-mcp**: both are Rust clients of the same market API.
+
+[`integration` issues](https://github.com/search?q=org%3Acartiq-ai+is%3Aissue+is%3Aopen+label%3Aintegration&type=issues) connect a project to an agent framework or tool. Once you have a merged pull request, you can add yourself to **[CartIQ talent](https://github.com/cartiq-ai/talent)**, which links your merged work. Tips on making your work count: **[STANDING-OUT.md](https://github.com/cartiq-ai/.github/blob/main/STANDING-OUT.md)**.
+
 ## Contributors
 
 <!-- contributors:start -->
