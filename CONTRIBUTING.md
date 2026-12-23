@@ -23,6 +23,9 @@ Look for these labels:
 - `good first issue`: small, well-defined, good for a first contribution.
 - `help wanted`: maintainers would welcome a contribution.
 - `agent-ready`: scoped with file pointers and acceptance criteria, so it suits a coding agent (and people who like a clear brief).
+- `integration`: connects a project to an agent framework, registry or tool. A good second issue once you know one codebase.
+
+Not sure where to begin? The [organisation page](https://github.com/cartiq-ai) groups open issues into tracks (Rust, SDKs, web and data tools, Agent Skills, curated lists) and suggests a second project that builds on your first.
 
 Issues without `help wanted` usually need a maintainer decision or access to the hosted API or release credentials. You're welcome to comment on them, but please check before starting a PR.
 
@@ -45,9 +48,11 @@ Comment on the issue to say you're working on it, so two people don't do the sam
 
 Commit messages should say what changed and why, in plain English. If you used a coding agent, that's fine: you're responsible for understanding and standing behind every line in the PR.
 
-## What you get
+## Credit
 
-Every PR gets a review from a maintainer, and contributors are credited in the release notes and on the [organisation page](https://github.com/cartiq-ai).
+Every PR gets a review from a maintainer, and contributors are credited in the release notes and on the contributors wall on the [organisation page](https://github.com/cartiq-ai).
+
+Once you have a merged pull request, you can add yourself to [CartIQ talent](https://github.com/cartiq-ai/talent) ([how to join](https://github.com/cartiq-ai/talent/blob/main/JOINING.md)). Your page links your merged pull requests. For more ways to make your work count, read [Standing out as a CartIQ contributor](STANDING-OUT.md).
 
 ## Design questions and ideas
 
