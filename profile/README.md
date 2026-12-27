@@ -90,6 +90,7 @@ The tools sit on the same API, so your first project gives you a head start on t
 <a href="https://github.com/volkan-creator"><img src="https://github.com/volkan-creator.png?size=96" width="48" height="48" alt="volkan-creator" title="volkan-creator"></a>
 <a href="https://github.com/Dani-Google"><img src="https://github.com/Dani-Google.png?size=96" width="48" height="48" alt="Dani-Google" title="Dani-Google"></a>
 <a href="https://github.com/jayc525"><img src="https://github.com/jayc525.png?size=96" width="48" height="48" alt="jayc525" title="jayc525"></a>
+<a href="https://github.com/supriya150207"><img src="https://github.com/supriya150207.png?size=96" width="48" height="48" alt="supriya150207" title="supriya150207"></a>
 </p>
 
 Thank you to everyone who has contributed code, issues and ideas. Want to see your face here? Start with a [good first issue](https://github.com/orgs/cartiq-ai/projects/1) or say hello in [Discussions](https://github.com/orgs/cartiq-ai/discussions).
