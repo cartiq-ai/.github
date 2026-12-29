@@ -73,11 +73,12 @@ The tools sit on the same API, so your first project gives you a head start on t
 <p align="left">
 <a href="https://github.com/atirupati7"><img src="https://github.com/atirupati7.png?size=96" width="48" height="48" alt="atirupati7" title="atirupati7"></a>
 <a href="https://github.com/AhmadBilalDSA"><img src="https://github.com/AhmadBilalDSA.png?size=96" width="48" height="48" alt="AhmadBilalDSA" title="AhmadBilalDSA"></a>
+<a href="https://github.com/volkan-creator"><img src="https://github.com/volkan-creator.png?size=96" width="48" height="48" alt="volkan-creator" title="volkan-creator"></a>
 <a href="https://github.com/Mahdere2"><img src="https://github.com/Mahdere2.png?size=96" width="48" height="48" alt="Mahdere2" title="Mahdere2"></a>
 <a href="https://github.com/sapeyasapeya-create"><img src="https://github.com/sapeyasapeya-create.png?size=96" width="48" height="48" alt="sapeyasapeya-create" title="sapeyasapeya-create"></a>
-<a href="https://github.com/volkan-creator"><img src="https://github.com/volkan-creator.png?size=96" width="48" height="48" alt="volkan-creator" title="volkan-creator"></a>
 <a href="https://github.com/techkayacodes"><img src="https://github.com/techkayacodes.png?size=96" width="48" height="48" alt="techkayacodes" title="techkayacodes"></a>
 <a href="https://github.com/Pybsama"><img src="https://github.com/Pybsama.png?size=96" width="48" height="48" alt="Pybsama" title="Pybsama"></a>
+<a href="https://github.com/Ayush-Khemani"><img src="https://github.com/Ayush-Khemani.png?size=96" width="48" height="48" alt="Ayush-Khemani" title="Ayush-Khemani"></a>
 <a href="https://github.com/vdimarco"><img src="https://github.com/vdimarco.png?size=96" width="48" height="48" alt="vdimarco" title="vdimarco"></a>
 <a href="https://github.com/Atarayo0"><img src="https://github.com/Atarayo0.png?size=96" width="48" height="48" alt="Atarayo0" title="Atarayo0"></a>
 <a href="https://github.com/NehaShekhawat30"><img src="https://github.com/NehaShekhawat30.png?size=96" width="48" height="48" alt="NehaShekhawat30" title="NehaShekhawat30"></a>
@@ -91,7 +92,6 @@ The tools sit on the same API, so your first project gives you a head start on t
 <a href="https://github.com/Dani-Google"><img src="https://github.com/Dani-Google.png?size=96" width="48" height="48" alt="Dani-Google" title="Dani-Google"></a>
 <a href="https://github.com/jayc525"><img src="https://github.com/jayc525.png?size=96" width="48" height="48" alt="jayc525" title="jayc525"></a>
 <a href="https://github.com/supriya150207"><img src="https://github.com/supriya150207.png?size=96" width="48" height="48" alt="supriya150207" title="supriya150207"></a>
-<a href="https://github.com/Ayush-Khemani"><img src="https://github.com/Ayush-Khemani.png?size=96" width="48" height="48" alt="Ayush-Khemani" title="Ayush-Khemani"></a>
 </p>
 
 Thank you to everyone who has contributed code, issues and ideas. Want to see your face here? Start with a [good first issue](https://github.com/orgs/cartiq-ai/projects/1) or say hello in [Discussions](https://github.com/orgs/cartiq-ai/discussions).
